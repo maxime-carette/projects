@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maxime — Développeur logiciel</title>
+  <meta name="description" content="Annuaire des projets de Maxime : jeux, outils et expériences, la plupart encore en chantier.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23E2553F'/><path d='M14 62a36 36 0 0 1 72 0z' fill='%23E9A23B'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main>
+    <!-- ================= ACCUEIL ================= -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Maxime · Développeur logiciel</p>
+        <h1>
+          Un annuaire des projets que je <em>développe</em>.
+        </h1>
+        <p class="lead">
+          Je suis développeur, et ce site référence les projets que je mène sur mon temps libre.
+          Chacun part d'une idée ou d'une curiosité : je les fais pour explorer et apprendre,
+          pas pour livrer un produit fini. Ils avancent au rythme de mes envies.
+        </p>
+        <div class="hero-actions">
+          <a href="#projets" class="link-arrow">Découvrir les projets <span>↓</span></a>
+        </div>
+      </div>
+
+      <svg class="hero-art" viewBox="0 0 400 400" aria-hidden="true">
+        <rect x="0" y="0" width="400" height="400" rx="200" fill="var(--peach)" opacity=".35"/>
+        <path d="M60 340 a140 140 0 0 1 280 0z" fill="var(--coral)"/>
+        <path d="M100 340 a100 100 0 0 1 200 0z" fill="var(--mustard)"/>
+        <path d="M140 340 a60 60 0 0 1 120 0z" fill="var(--paper)"/>
+        <circle cx="300" cy="110" r="26" fill="var(--ink)"/>
+        <line x1="40" y1="340" x2="360" y2="340" stroke="var(--ink)" stroke-width="2"/>
+      </svg>
+    </section>
+
+    <!-- ================= PROJETS ================= -->
+    <section id="projets" class="section">
+      <div class="section-head">
+        <span class="num">01</span>
+        <h2>Projets personnels</h2>
+      </div>
+
+      <article class="project reveal">
+        <a class="project-visual" href="https://github.com/maxime-carette/PokemonEmblem" target="_blank" rel="noopener" aria-label="Voir Pokémon Emblem sur GitHub">
+          <img src="images/pokemon-emblem.png" alt="Capture de Pokémon Emblem : une carte en tuiles avec les portées d'attaque, la fiche d'un pokémon allié à gauche et la prévision du combat contre un ennemi à droite" loading="lazy">
+        </a>
+        <div class="project-body">
+          <p class="project-meta">Jeu vidéo · 2026 <span class="status s-wip">En cours</span></p>
+          <h3>Pokémon Emblem</h3>
+          <p>Un jeu de combat tactique au tour par tour, à la manière de Fire Emblem, avec des pokémon.
+            Le moteur repose sur une architecture ECS : la carte, chaque case, chaque pokémon et chaque
+            attaque sont des entités. Déplacements, portées, prévision et résolution des combats, riposte
+            et alternance des phases sont en place, avec des tests. Les cartes sont dessinées avec un
+            éditeur maison écrit en C#. Prochaine étape : l'IA ennemie.</p>
+          <ul class="tags"><li>C++20</li><li>SFML 3</li><li>EnTT</li><li>CMake</li><li>C#</li></ul>
+          <a href="https://github.com/maxime-carette/PokemonEmblem" class="link-arrow" target="_blank" rel="noopener">Voir sur GitHub <span>→</span></a>
+          <p class="credit">Sprites © <a href="https://sprites.pmdcollab.org/" target="_blank" rel="noopener">PMDCollab</a></p>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <a class="project-visual" href="https://github.com/maxime-carette/MapVisualizer" target="_blank" rel="noopener" aria-label="Voir MapVisualizer sur GitHub">
+          <img src="images/mapvisualizer.png" alt="Capture de MapVisualizer : une couche vecteur de lignes rouges affichée sur le fond OpenStreetMap autour de Toulouse, avec le panneau des couches à gauche" loading="lazy">
+        </a>
+        <div class="project-body">
+          <p class="project-meta">Logiciel · 2026 <span class="status s-wip">En cours</span></p>
+          <h3>MapVisualizer</h3>
+          <p>Un visualiseur de cartes en temps réel, en Lambert-93 : fond OpenStreetMap, couches vecteur
+            ouvertes avec GDAL et chargées à la demande, et position d'un capteur reçue en direct
+            (MAVLink sur UDP, avec un simulateur fourni). Le cœur, indépendant de Qt, gère le tuilage en
+            quadtree, un cache par blocs et le chargement en parallèle sur plusieurs threads.</p>
+          <ul class="tags"><li>C++20</li><li>Qt 6</li><li>GDAL</li><li>MAVLink</li><li>vcpkg</li></ul>
+          <a href="https://github.com/maxime-carette/MapVisualizer" class="link-arrow" target="_blank" rel="noopener">Voir sur GitHub <span>→</span></a>
+          <p class="credit">Fond de carte © contributeurs OpenStreetMap</p>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <a class="project-visual" href="https://github.com/maxime-carette/restaurant-inventory-management" target="_blank" rel="noopener" aria-label="Voir l'inventaire resto-hôtel sur GitHub">
+          <svg viewBox="0 0 400 300" aria-hidden="true">
+            <rect width="400" height="300" fill="var(--ink)"/>
+            <rect x="40" y="40" width="320" height="220" rx="10" fill="var(--paper)"/>
+            <rect x="40" y="40" width="320" height="34" rx="10" fill="var(--mustard)"/>
+            <rect x="40" y="62" width="320" height="12" fill="var(--mustard)"/>
+            <g fill="var(--line)">
+              <rect x="60" y="92" width="110" height="10" rx="5"/><rect x="60" y="120" width="90" height="10" rx="5"/>
+              <rect x="60" y="148" width="120" height="10" rx="5"/><rect x="60" y="176" width="80" height="10" rx="5"/>
+            </g>
+            <g fill="var(--coral)">
+              <rect x="230" y="92" width="100" height="10" rx="5"/><rect x="230" y="120" width="60" height="10" rx="5"/>
+              <rect x="230" y="148" width="85" height="10" rx="5"/><rect x="230" y="176" width="35" height="10" rx="5"/>
+            </g>
+            <rect x="60" y="214" width="90" height="26" rx="13" fill="var(--ink)"/>
+            <circle cx="320" cy="227" r="13" fill="var(--peach)"/>
+          </svg>
+        </a>
+        <div class="project-body">
+          <p class="project-meta">Application web · 2026 <span class="status s-proto">Prototype</span></p>
+          <h3>Inventaire resto-hôtel</h3>
+          <p>Une application d'inventaire pour un hôtel-restaurant, réalisée avec Google Gemini pour
+            tester ce qu'un assistant IA sait produire. Saisie par service (réception, bar, cuisine,
+            étage, petit-déjeuner), import CSV avec diagnostic des lignes erronées, modèles d'inventaire,
+            archives et analyse des stocks par Gemini. Le parseur CSV est couvert par des tests.</p>
+          <ul class="tags"><li>TypeScript</li><li>React</li><li>Vite</li><li>Vitest</li><li>Gemini API</li></ul>
+          <a href="https://github.com/maxime-carette/restaurant-inventory-management" class="link-arrow" target="_blank" rel="noopener">Voir sur GitHub <span>→</span></a>
+        </div>
+      </article>
+    </section>
+
+    <section id="etudes" class="section">
+      <div class="section-head">
+        <span class="num">02</span>
+        <h2>Faits <em>en plus</em> de mes études</h2>
+      </div>
+      <p class="badges"><span class="legend">En dehors des cours</span><span class="legend">Sans IA</span></p>
+      <p class="callout">Aucun de ces projets n'était demandé par l'école : je les ai réalisés
+        sur mon temps libre, en parallèle de mes cours. Je n'ai pas conservé tous les codes sources,
+        d'où les vidéos et les images.</p>
+
+      <!-- Liste dépliable : un <details> par projet.
+           Vidéo YouTube : <iframe data-src="https://www.youtube-nocookie.com/embed/ID_DE_LA_VIDEO" ...>
+           Image : <img src="images/nom.png" alt="..."> -->
+      <article class="reveal">
+        <ul class="mini-list">
+          <li>
+            <details>
+              <summary class="row"><strong>Hackathon Sopra Steria, 1<sup>re</sup> place</strong> (octobre 2017) : en 24 h, un parcours de mini-jeux en réalité augmentée pour accueillir les nouveaux collaborateurs</summary>
+              <div class="media-text">
+                <p>Thème : le bien-être au travail. En équipe de quatre (deux élèves ingénieurs de l'ISIMA,
+                  deux élèves d'école de management), nous devions livrer en 24 h un prototype, un business plan
+                  et une présentation devant des entreprises de Clermont-Ferrand. Les nouveaux arrivants
+                  parcourent l'agence avec un téléphone et scannent des marqueurs ; chacun lance un mini-jeu
+                  sur les habitudes de l'entreprise (repas, tenue, covoiturage).</p>
+                <ul class="tags"><li>Unity</li><li>C#</li><li>Vuforia</li><li>Blender</li></ul>
+              </div>
+              <div class="media">
+                <iframe data-src="https://www.youtube-nocookie.com/embed/KGPJMoMrEPA" title="Vidéo du hackathon Sopra Steria" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary class="row"><strong>Village façon Animal Crossing</strong> : l'effet de monde courbé recréé en shaders, codé en deux jours</summary>
+              <div class="media-text">
+                <p>Un projet nostalgique pour progresser en m'amusant. Je me suis concentré sur les shaders
+                  qui courbent le monde à l'horizon et sur l'animation des personnages. Pas de canne à pêche
+                  ni d'inventaire : ce sera peut-être pour un jour. Attention, la vidéo a du son.</p>
+                <ul class="tags"><li>Unity</li><li>C#</li><li>Shaders</li></ul>
+              </div>
+              <div class="media">
+                <iframe data-src="https://www.youtube-nocookie.com/embed/vxCJ9Tid3XM" title="Vidéo du village façon Animal Crossing" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary class="row"><strong>AudioVisualiser</strong> : visualiseur de musique en temps réel, conçu pour le concert de mon groupe</summary>
+              <div class="media-text">
+                <p>Le son du micro est analysé en temps réel (transformée de Fourier) pour animer un cercle
+                  de barres autour du logo du groupe, Basse Cour, avec fumée, bloom et sol en eau.</p>
+              </div>
+              <div class="media media-image">
+                <img src="images/audiovisualiser.png" alt="Capture de l'AudioVisualiser : des barres blanches disposées en cercle autour du logo Basse Cour, au-dessus d'un sol d'eau sombre" loading="lazy">
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary class="row"><strong>Robot Escape</strong> : mon premier jeu 2D, une course infinie</summary>
+              <div class="media-text">
+                <p>Le petit robot M.O.X. saute de plateforme en plateforme et ramasse des pièces ; plus il en
+                  ramasse, plus la caméra accélère. Le plus dur : doser l'apparition des plateformes pour que
+                  le jeu reste jouable à grande vitesse. Projet en pause.</p>
+              </div>
+              <div class="media">
+                <iframe data-src="https://www.youtube-nocookie.com/embed/0jpmSmfywqs" title="Vidéo de Robot Escape" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary class="row"><strong>Shooting Laser</strong> : début d'un jeu de tir en ligne multijoueur</summary>
+              <div class="media-text">
+                <p>Après avoir découvert Photon Engine en alternance, j'ai voulu faire mon propre jeu en ligne.
+                  Seul l'écran de connexion est terminé, avec une vidéo d'intro montée sous After Effects.</p>
+                <ul class="tags"><li>Unity</li><li>C#</li><li>Photon</li></ul>
+              </div>
+              <div class="media">
+                <iframe data-src="https://www.youtube-nocookie.com/embed/rHoPNfGbR0Y" title="Vidéo de Shooting Laser" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              </div>
+            </details>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#">Haut de page ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
